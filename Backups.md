@@ -5,7 +5,7 @@ HBOX backs up with [restic](https://restic.net): encrypted, deduplicated
 in **Backups** ([Backrest](https://github.com/garethgeorge/backrest)) at
 `https://<server>:6443`, with the HBOX administrator login.
 
-To get files back, see [Restore](Restore.md).
+To get files back, see [Restore](Restore).
 
 ## Backup disk
 
@@ -25,7 +25,7 @@ sudo hbox backup disk
 | --- | --- |
 | Empty | You type its name (e.g. `sda`) to confirm; HBOX partitions and formats it (ext4) |
 | Has data | Nothing is changed unless you choose `--format` (erase) or `--keep` (keep its files; backups go in a folder `hbox/`; ext4, xfs, btrfs or exFAT only) |
-| Has HBOX backups | Used as it is; you enter their password ([new server](Restore.md#on-a-new-server)) |
+| Has HBOX backups | Used as it is; you enter their password ([new server](Restore#on-a-new-server)) |
 | Runs this server | Refused |
 
 HBOX mounts the disk at `/mnt/hbox-backup` (by UUID, with `nofail`, so the

@@ -6,7 +6,7 @@ HBOX is built for a home network and Tailscale, not the public internet.
 
 Never forward ports 80, 443, 2443, 3443, 5443, 6443 (or optional apps' ports)
 on your router. Admin and Backups control the whole server. For access away
-from home, use [Remote access](Remote-access.md): only devices on your
+from home, use [Remote access](Remote-access): only devices on your
 tailnet can connect.
 
 ## What protects what

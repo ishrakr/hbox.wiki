@@ -2,7 +2,7 @@
 
 | App | Address | Software |
 | --- | --- | --- |
-| Dashboard | `https://hbox.local` | HBOX's start page ([Dashboard](Dashboard.md)) |
+| Dashboard | `https://hbox.local` | HBOX's start page ([Dashboard](Dashboard)) |
 | Photos | `:2443` or `https://photos.local` | [Immich](https://immich.app) |
 | Files | `:3443` or `https://files.local` | [Nextcloud](https://nextcloud.com) |
 | Admin | `:5443` or `https://admin.local` | [Dockge](https://github.com/louislam/dockge) |
@@ -10,7 +10,7 @@
 | Remote access | optional | [Tailscale](https://tailscale.com) |
 
 Ports work on every address of the server; see
-[Addresses and HTTPS](Addresses-and-HTTPS.md).
+[Addresses and HTTPS](Addresses-and-HTTPS).
 
 ## Photos (Immich)
 
@@ -39,22 +39,22 @@ sudo docker exec -u abc nextcloud php /app/www/public/occ <command>
 
 Start, stop, restart, view logs and open terminals for each part of HBOX.
 Stacks: **hbox-core** (proxy and dashboard), **hbox-photos**, **hbox-files**,
-**hbox-tailscale**, and one per [optional app](Optional-apps.md).
+**hbox-tailscale**, and one per [optional app](Optional-apps).
 
 Prefer `sudo hbox update` over Dockge's *Update* button: it backs up first and
 keeps app versions in step with HBOX.
 
 Anyone who can log in to Admin controls the server (Docker access is root
-access). See [Security](Security.md).
+access). See [Security](Security).
 
 ## Backups (Backrest)
 
 Runs, schedules and manages the encrypted backups: back up now, history,
 browse and restore files, retention and notifications. Appears once backups
-are set up. See [Backups](Backups.md).
+are set up. See [Backups](Backups).
 
 ## App versions
 
 Versions are pinned in HBOX's compose files and change with
-[HBOX updates](Updates.md), after testing. To hold an app at a version of your
-own, set it in `/opt/hbox/.env` ([Configuration](Configuration.md#app-versions)).
+[HBOX updates](Updates), after testing. To hold an app at a version of your
+own, set it in `/opt/hbox/.env` ([Configuration](Configuration#app-versions)).

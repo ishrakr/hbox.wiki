@@ -12,7 +12,7 @@ IP, the Tailscale IP and the tailnet name.
 | `https://<address>:3443/` | Files |
 | `https://<address>:5443/` | Admin |
 | `https://<address>:6443/` | Backups (once set up) |
-| `https://<address>:<port>/` | Each enabled [optional app](Optional-apps.md) |
+| `https://<address>:<port>/` | Each enabled [optional app](Optional-apps) |
 | `/photos`, `/files`, `/admin`, `/backups` | Redirect to the matching port |
 | `http://<address>/hbox-ca.crt` | HBOX's CA certificate |
 
@@ -52,7 +52,7 @@ names, hostname, LAN IP, Tailscale IP and tailnet name, and
 
 - It is reissued automatically when an address changes (weekly check, and
   immediately after `hbox enable tailscale`) and 30 days before it expires.
-- Devices trust the CA once ([First steps](First-steps.md#2-trust-hboxs-https));
+- Devices trust the CA once ([First steps](First-steps#2-trust-hboxs-https));
   renewals need nothing more.
 - `sudo hbox certs names` lists the covered names; `sudo hbox certs renew`
   reissues now.

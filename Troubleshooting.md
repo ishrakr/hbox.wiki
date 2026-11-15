@@ -12,10 +12,10 @@ the fix for each problem.
 ## Browser warns about the certificate
 
 The device doesn't trust HBOX's CA yet: see
-[First steps](First-steps.md#2-trust-hboxs-https). If it trusted it before,
+[First steps](First-steps#2-trust-hboxs-https). If it trusted it before,
 the name you're using may be missing from the certificate:
 `sudo hbox certs names`, then add it to `HBOX_EXTRA_NAMES` (see
-[Addresses](Addresses-and-HTTPS.md#other-names)).
+[Addresses](Addresses-and-HTTPS#other-names)).
 
 ## `hbox.local` doesn't open
 
@@ -54,7 +54,7 @@ then `sudo hbox certs renew` and `sudo hbox update`.
 
 | Symptom | Fix |
 | --- | --- |
-| "Files tracked by git were changed on this server" | Undo the edits (`sudo git -C /opt/hbox checkout -- <file>`), or keep them in `.env` / `local/` ([Updates](Updates.md#local-changes)) |
+| "Files tracked by git were changed on this server" | Undo the edits (`sudo git -C /opt/hbox checkout -- <file>`), or keep them in `.env` / `local/` ([Updates](Updates#local-changes)) |
 | Update failed halfway | Fix the cause shown, then run `sudo hbox update` again; finished steps are kept |
 | Problem after an update | `sudo hbox rollback` |
 | Dashboard update failed | `/var/lib/hbox/update.log` |

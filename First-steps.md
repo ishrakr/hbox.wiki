@@ -12,7 +12,7 @@ Pick the disk; for an empty disk you type its name to confirm. HBOX prepares
 it and prints a **repository password: store it off the server** (password
 manager or paper). Without it, backups cannot be restored on another machine.
 
-NAS and cloud storage also work: see [Backups](Backups.md).
+NAS and cloud storage also work: see [Backups](Backups).
 
 ## 2. Trust HBOX's HTTPS
 
@@ -38,7 +38,7 @@ certificate is renewed.
 | Immich | `https://photos.local` or `https://<server-ip>:2443` |
 | Nextcloud | `https://files.local` or `https://<server-ip>:3443` |
 
-With [remote access](Remote-access.md), use the tailnet name instead
+With [remote access](Remote-access), use the tailnet name instead
 (`https://hbox.<tailnet>.ts.net:2443`) so the apps work at home and away.
 
 If `.local` names don't resolve on a device (some Android versions, guest

@@ -42,4 +42,4 @@ copy it to `/opt/hbox/local/dashboard.json`, edit it, and run
 | `logo` | An SVG or PNG file name in `config/dashboard/icons/` |
 | `health` | Name of a `/health/<name>` check (shipped apps only) |
 
-[Optional apps](Optional-apps.md) add their own card automatically.
+[Optional apps](Optional-apps) add their own card automatically.

@@ -76,12 +76,12 @@ Typical changes:
 | --- | --- |
 | New app version | Change the image tag in `stacks/*/compose.yaml`; read the release notes first. Nextcloud moves one major version per release. |
 | Fix or new setting | Edit the file; it reaches servers on update |
-| Something that must happen once on existing servers | Add a [patch](Patches.md) |
-| New optional software | Add `apps/<name>/` ([Optional apps](Optional-apps.md)) |
+| Something that must happen once on existing servers | Add a [patch](Patches) |
+| New optional software | Add `apps/<name>/` ([Optional apps](Optional-apps)) |
 
 Keep `main` releasable: servers following it install every push.
 
 ## Wiki
 
-The wiki lives in `wiki/`. Edit it with the code it describes; it is
-published to the GitHub wiki.
+The wiki lives in `wiki/`. Edit it with the code it describes, then publish
+it to the GitHub wiki with `make wiki`.

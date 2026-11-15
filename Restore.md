@@ -37,7 +37,7 @@ The current databases are **kept** as `*.pre-restore-<time>` folders under
 
 ## On a new server
 
-1. [Install HBOX](Installation.md) (the same `--data-root` as before, if you
+1. [Install HBOX](Installation) (the same `--data-root` as before, if you
    can).
 2. Connect the backups:
    - backup disk: plug it in and run `sudo hbox backup disk`. It recognizes

@@ -57,7 +57,7 @@ Run as root (`sudo hbox ...`). `hbox help` shows the same list.
 
 | Command | Does |
 | --- | --- |
-| `hbox setup [options]` | Configure and start HBOX (the installer runs this; see [Installation](Installation.md#options)) |
+| `hbox setup [options]` | Configure and start HBOX (the installer runs this; see [Installation](Installation#options)) |
 | `hbox uninstall [--yes]` | Remove HBOX's services; keeps data, configuration and backups |
 
 ## Used by system services

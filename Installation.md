@@ -40,11 +40,11 @@ curl -fsSL https://raw.githubusercontent.com/ishrakr/hbox/main/install.sh |
 | `--admin-user NAME` | Administrator for Files and Admin (default `admin`) |
 | `--admin-email EMAIL` | Administrator for Photos (default `admin@hbox.local`) |
 | `--timezone TZ` | e.g. `Europe/Berlin` (default: the server's zone) |
-| `--tailscale-authkey KEY` | Turn on [remote access](Remote-access.md) during install |
+| `--tailscale-authkey KEY` | Turn on [remote access](Remote-access) during install |
 | `--no-mdns` | Don't announce the `.local` names |
-| `--ref REF` | Follow a branch or tag instead of `main` (see [Updates](Updates.md)) |
+| `--ref REF` | Follow a branch or tag instead of `main` (see [Updates](Updates)) |
 | `--dir PATH` | Install somewhere other than `/opt/hbox` |
-| `--migrate` | Adopt an existing hbox-apps server ([guide](Migrating-from-hbox-apps.md)) |
+| `--migrate` | Adopt an existing hbox-apps server ([guide](Migrating-from-hbox-apps)) |
 | `--yes` | Don't ask for confirmation |
 | `--skip-setup` | Install prerequisites and files only; run `sudo hbox setup` later |
 
@@ -60,7 +60,7 @@ links it to git, so `hbox update` works as usual.
 
 ## After installing
 
-Continue with [First steps](First-steps.md). The login is shown again with
+Continue with [First steps](First-steps). The login is shown again with
 `sudo hbox credentials`.
 
 ## Uninstall

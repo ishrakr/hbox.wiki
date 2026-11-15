@@ -66,7 +66,7 @@ It also handles a Dockge-style deployment (`/opt/stacks/*`, `/opt/dockge`):
 ## After migrating
 
 1. `sudo hbox doctor`
-2. Set up backups if none were adopted: [Backups](Backups.md).
+2. Set up backups if none were adopted: [Backups](Backups).
 3. Trust HBOX's certificate on each device: `sudo hbox ca`. Until then, the
    Nextcloud apps ask once to accept the new certificate.
 4. In the Nextcloud and Immich apps, change addresses that used `:8443` or

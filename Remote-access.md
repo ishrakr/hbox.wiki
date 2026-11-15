@@ -53,4 +53,4 @@ The identity is kept for turning it on again.
 
 If Tailscale already runs on the host itself, don't enable HBOX's. Add the
 host's tailnet name and Tailscale IP to `HBOX_EXTRA_NAMES` instead (see
-[Addresses and HTTPS](Addresses-and-HTTPS.md#other-names)).
+[Addresses and HTTPS](Addresses-and-HTTPS#other-names)).

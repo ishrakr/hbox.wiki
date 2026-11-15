@@ -3,7 +3,7 @@
 `/opt/hbox` is a git checkout of [ishrakr/hbox](https://github.com/ishrakr/hbox).
 Everything HBOX runs comes from it: app versions, the nginx configuration, the
 dashboard, the `hbox` command, system services, optional apps and
-[patches](Patches.md). Servers pick up changes with:
+[patches](Patches). Servers pick up changes with:
 
 ```sh
 sudo hbox update            # back up, then install the latest version
@@ -12,7 +12,7 @@ sudo hbox rollback          # back to the version before the last update
 sudo hbox version
 ```
 
-Or from the [dashboard](Dashboard.md#update-button): **Check for updates**,
+Or from the [dashboard](Dashboard#update-button): **Check for updates**,
 then **Update now**.
 
 ## What an update does
@@ -56,7 +56,7 @@ sudo hbox rollback v1.2.0    # a specific version
 Rollback restores HBOX's files and app versions and restarts what changed. It
 doesn't touch data. If an update already let an app upgrade its database, an
 older app version may refuse to start: then restore the backup the update made
-([Restore](Restore.md#everything)).
+([Restore](Restore#everything)).
 
 ## Local changes
 

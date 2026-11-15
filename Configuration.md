@@ -9,14 +9,14 @@ links to this one file, so Admin (Dockge) sees the same settings.
 | `DATA_ROOT` | `/DATA` | Photos, files, databases and app state |
 | `TZ` | server's zone | Time zone for all apps |
 | `PUID` / `PGID` | `1000` | Owner of Nextcloud's files on disk |
-| `HBOX_REF` | `main` | What updates follow ([Updates](Updates.md#release-channels)) |
+| `HBOX_REF` | `main` | What updates follow ([Updates](Updates#release-channels)) |
 | `HBOX_AUTO_UPDATE` | `0` | `1`: install updates automatically after the daily check |
 | `HBOX_REPO` | GitHub | Where updates come from |
 | `HBOX_APPS` | | Enabled optional apps (managed by `hbox apps`) |
 | `HBOX_MDNS` | `1` | Announce the `.local` names |
 | `HBOX_EXTRA_NAMES` | | Extra names/IPs for HTTPS and Nextcloud, comma-separated |
 | `APP_BIND_ADDRESS` | `127.0.0.1` | `0.0.0.0` also exposes Photos' and Files' own ports (2283, 8443) to the network, bypassing HBOX's HTTPS; not recommended |
-| `HBOX_ENABLE_TAILSCALE`, `TS_*` | off | [Remote access](Remote-access.md) |
+| `HBOX_ENABLE_TAILSCALE`, `TS_*` | off | [Remote access](Remote-access) |
 | `IMMICH_DB_PASSWORD`, `NEXTCLOUD_DB_PASSWORD` | generated | Database passwords; changing them here doesn't change an existing database |
 
 ## Storage
